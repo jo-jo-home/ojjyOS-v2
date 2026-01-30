@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ojjyOS v2 Panel Configuration
+  macOS-style top bar layout
+  Made by Jonas Lee
+-->
+<channel name="xfce4-panel" version="1.0">
+  <!-- Panel Configuration -->
+  <property name="configver" type="int" value="2"/>
+  <property name="panels" type="array">
+    <value type="int" value="1"/>
+  </property>
+
+  <!-- Panel 1: Top Bar (macOS-style) -->
+  <property name="panel-1" type="empty">
+    <property name="position" type="string" value="p=6;x=0;y=0"/>
+    <property name="length" type="uint" value="100"/>
+    <property name="position-locked" type="bool" value="true"/>
+    <property name="icon-size" type="uint" value="18"/>
+    <property name="size" type="uint" value="32"/>
+    <property name="mode" type="uint" value="0"/>
+    <property name="autohide-behavior" type="uint" value="0"/>
+    <property name="enter-opacity" type="uint" value="100"/>
+    <property name="leave-opacity" type="uint" value="100"/>
+    <property name="background-style" type="uint" value="1"/>
+    <property name="background-rgba" type="array">
+      <value type="double" value="0.058824"/>
+      <value type="double" value="0.090196"/>
+      <value type="double" value="0.164706"/>
+      <value type="double" value="0.85"/>
+    </property>
+    <property name="plugin-ids" type="array">
+      <!-- Left side: App menu -->
+      <value type="int" value="1"/>
+      <value type="int" value="2"/>
+      <!-- Separator (expandable) -->
+      <value type="int" value="3"/>
+      <!-- Center: Clock -->
+      <value type="int" value="4"/>
+      <!-- Separator (expandable) -->
+      <value type="int" value="5"/>
+      <!-- Right side: System tray, indicators -->
+      <value type="int" value="6"/>
+      <value type="int" value="7"/>
+      <value type="int" value="8"/>
+      <value type="int" value="9"/>
+      <value type="int" value="10"/>
+      <value type="int" value="11"/>
+    </property>
+  </property>
+
+  <!-- Plugin 1: Whisker Menu (App Menu) -->
+  <property name="plugin-1" type="string" value="whiskermenu">
+    <property name="button-title" type="string" value="ojjyOS"/>
+    <property name="button-icon" type="string" value="ojjyos-logo"/>
+    <property name="show-button-title" type="bool" value="true"/>
+    <property name="show-button-icon" type="bool" value="true"/>
+    <property name="launcher-show-name" type="bool" value="true"/>
+    <property name="launcher-show-description" type="bool" value="true"/>
+    <property name="item-icon-size" type="int" value="2"/>
+    <property name="hover-switch-category" type="bool" value="true"/>
+    <property name="category-show-name" type="bool" value="true"/>
+    <property name="position-search-alternate" type="bool" value="true"/>
+    <property name="position-commands-alternate" type="bool" value="true"/>
+    <property name="menu-width" type="int" value="480"/>
+    <property name="menu-height" type="int" value="550"/>
+  </property>
+
+  <!-- Plugin 2: Separator -->
+  <property name="plugin-2" type="string" value="separator">
+    <property name="style" type="uint" value="0"/>
+  </property>
+
+  <!-- Plugin 3: Expandable Separator (left) -->
+  <property name="plugin-3" type="string" value="separator">
+    <property name="expand" type="bool" value="true"/>
+    <property name="style" type="uint" value="0"/>
+  </property>
+
+  <!-- Plugin 4: Clock (center) -->
+  <property name="plugin-4" type="string" value="clock">
+    <property name="digital-format" type="string" value="%a %b %d  %l:%M %p"/>
+    <property name="mode" type="uint" value="2"/>
+    <property name="tooltip-format" type="string" value="%A, %B %d, %Y"/>
+  </property>
+
+  <!-- Plugin 5: Expandable Separator (right) -->
+  <property name="plugin-5" type="string" value="separator">
+    <property name="expand" type="bool" value="true"/>
+    <property name="style" type="uint" value="0"/>
+  </property>
+
+  <!-- Plugin 6: Notification Area -->
+  <property name="plugin-6" type="string" value="systray">
+    <property name="square-icons" type="bool" value="true"/>
+    <property name="icon-size" type="int" value="18"/>
+  </property>
+
+  <!-- Plugin 7: Separator -->
+  <property name="plugin-7" type="string" value="separator">
+    <property name="style" type="uint" value="0"/>
+  </property>
+
+  <!-- Plugin 8: PulseAudio -->
+  <property name="plugin-8" type="string" value="pulseaudio">
+    <property name="enable-keyboard-shortcuts" type="bool" value="true"/>
+    <property name="show-notifications" type="bool" value="true"/>
+  </property>
+
+  <!-- Plugin 9: Network Manager -->
+  <property name="plugin-9" type="string" value="notification-area"/>
+
+  <!-- Plugin 10: Power Manager -->
+  <property name="plugin-10" type="string" value="power-manager-plugin"/>
+
+  <!-- Plugin 11: Actions (user menu) -->
+  <property name="plugin-11" type="string" value="actions">
+    <property name="appearance" type="uint" value="0"/>
+    <property name="items" type="array">
+      <value type="string" value="+lock-screen"/>
+      <value type="string" value="-switch-user"/>
+      <value type="string" value="-separator"/>
+      <value type="string" value="-suspend"/>
+      <value type="string" value="-hibernate"/>
+      <value type="string" value="-hybrid-sleep"/>
+      <value type="string" value="-separator"/>
+      <value type="string" value="+shutdown"/>
+      <value type="string" value="+restart"/>
+      <value type="string" value="-separator"/>
+      <value type="string" value="+logout"/>
+      <value type="string" value="-logout-dialog"/>
+    </property>
+  </property>
+</channel>

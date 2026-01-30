@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ojjyOS v2 Default Wallpaper
+  Blue gradient with subtle waves
+  Made by Jonas Lee
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <!-- Main gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="30%" style="stop-color:#1e3a5f"/>
+      <stop offset="60%" style="stop-color:#1e40af"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+
+    <!-- Glow gradient -->
+    <radialGradient id="glow1" cx="80%" cy="20%" r="50%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#60a5fa;stop-opacity:0"/>
+    </radialGradient>
+
+    <radialGradient id="glow2" cx="20%" cy="80%" r="40%">
+      <stop offset="0%" style="stop-color:#818cf8;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#818cf8;stop-opacity:0"/>
+    </radialGradient>
+
+    <!-- Wave filter for organic shapes -->
+    <filter id="blur">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="50"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+
+  <!-- Ambient glow spots -->
+  <ellipse cx="1500" cy="200" rx="600" ry="400" fill="url(#glow1)"/>
+  <ellipse cx="300" cy="800" rx="500" ry="350" fill="url(#glow2)"/>
+
+  <!-- Decorative wave shapes -->
+  <path d="M0 700 Q480 600 960 700 T1920 650 V1080 H0 Z"
+        fill="rgba(59, 130, 246, 0.15)" filter="url(#blur)"/>
+
+  <path d="M0 800 Q480 750 960 820 T1920 780 V1080 H0 Z"
+        fill="rgba(96, 165, 250, 0.1)" filter="url(#blur)"/>
+
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+    <path d="M 100 0 L 0 0 0 100" fill="none" stroke="rgba(255,255,255,0.02)" stroke-width="1"/>
+  </pattern>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+
+  <!-- Noise overlay for texture -->
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" result="noise"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feBlend in="SourceGraphic" in2="noise" mode="overlay"/>
+  </filter>
+  <rect width="100%" height="100%" fill="transparent" style="opacity:0.03" filter="url(#noise)"/>
+</svg>

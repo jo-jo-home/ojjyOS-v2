@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=About ojjyOS
+Comment=Information about ojjyOS v2
+Exec=/usr/share/ojjyos/about/about-ojjyos.py
+Icon=help-about
+Categories=System;
+Keywords=about;system;info;
+StartupNotify=true
