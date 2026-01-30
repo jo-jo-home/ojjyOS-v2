@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ojjyOS v2 Aurora Wallpaper
+  Northern lights effect in blue
+  Made by Jonas Lee
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="aurSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#020617"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+
+    <linearGradient id="aurora1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#60a5fa;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:0"/>
+    </linearGradient>
+
+    <linearGradient id="aurora2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#818cf8;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#a5b4fc;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#818cf8;stop-opacity:0"/>
+    </linearGradient>
+
+    <linearGradient id="aurora3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#22d3ee;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:0"/>
+    </linearGradient>
+
+    <filter id="aurBlur">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+  </defs>
+
+  <rect width="100%" height="100%" fill="url(#aurSky)"/>
+
+  <!-- Stars -->
+  <g fill="white" opacity="0.5">
+    <circle cx="100" cy="80" r="1.2"/>
+    <circle cx="250" cy="150" r="0.8"/>
+    <circle cx="400" cy="60" r="1"/>
+    <circle cx="600" cy="180" r="1.5"/>
+    <circle cx="800" cy="100" r="0.8"/>
+    <circle cx="1000" cy="200" r="1.2"/>
+    <circle cx="1200" cy="80" r="1"/>
+    <circle cx="1400" cy="160" r="1.5"/>
+    <circle cx="1600" cy="120" r="0.8"/>
+    <circle cx="1800" cy="180" r="1"/>
+    <circle cx="150" cy="250" r="0.6"/>
+    <circle cx="350" cy="300" r="0.8"/>
+    <circle cx="550" cy="350" r="0.6"/>
+    <circle cx="750" cy="280" r="1"/>
+    <circle cx="950" cy="320" r="0.6"/>
+    <circle cx="1150" cy="380" r="0.8"/>
+    <circle cx="1350" cy="300" r="0.6"/>
+    <circle cx="1550" cy="350" r="1"/>
+    <circle cx="1750" cy="280" r="0.6"/>
+  </g>
+
+  <!-- Aurora bands -->
+  <path d="M-100 200
+           C200 100, 400 300, 700 180
+           S1000 300, 1300 200
+           S1600 100, 2020 250
+           V600
+           C1700 500, 1400 650, 1100 550
+           S700 650, 400 550
+           S100 450, -100 550
+           Z"
+        fill="url(#aurora1)" filter="url(#aurBlur)"/>
+
+  <path d="M-100 280
+           C300 180, 500 380, 800 280
+           S1100 180, 1400 300
+           S1700 200, 2020 320
+           V650
+           C1800 550, 1500 700, 1200 600
+           S800 700, 500 600
+           S200 500, -100 620
+           Z"
+        fill="url(#aurora2)" filter="url(#aurBlur)"/>
+
+  <path d="M-100 350
+           C400 250, 600 450, 900 350
+           S1200 250, 1500 380
+           S1800 280, 2020 400
+           V700
+           C1850 600, 1600 750, 1300 650
+           S900 750, 600 650
+           S300 550, -100 680
+           Z"
+        fill="url(#aurora3)" filter="url(#aurBlur)"/>
+
+  <!-- Ground silhouette -->
+  <path d="M0 950 Q200 920, 400 940 T800 930 T1200 950 T1600 935 T1920 960 V1080 H0 Z"
+        fill="#0a0f1a"/>
+</svg>

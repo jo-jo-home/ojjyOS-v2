@@ -1,0 +1,25 @@
+#
+# ojjyOS v2 Plank Dock Configuration
+# Made by Jonas Lee
+#
+
+[PlankDockPreferences]
+# Dock appearance
+Alignment=3
+CurrentWorkspaceOnly=false
+DockItems=thunar.dockitem;;firefox.dockitem;;xfce4-terminal.dockitem;;mousepad.dockitem;;xfce4-settings-manager.dockitem
+HideMode=3
+IconSize=52
+ItemsAlignment=3
+LockItems=false
+Monitor=''
+Offset=0
+PinnedOnly=false
+Position=3
+PressureReveal=false
+ShowDockItem=false
+Theme=ojjyOS-Dock
+ToggleOnDock=true
+UnhideDelay=0
+ZoomEnabled=true
+ZoomPercent=150

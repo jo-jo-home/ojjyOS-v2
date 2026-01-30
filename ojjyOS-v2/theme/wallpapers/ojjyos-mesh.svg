@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ojjyOS v2 Mesh Gradient Wallpaper
+  Soft blue mesh gradient
+  Made by Jonas Lee
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <radialGradient id="mesh1" cx="20%" cy="30%" r="50%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:0"/>
+    </radialGradient>
+
+    <radialGradient id="mesh2" cx="80%" cy="20%" r="45%">
+      <stop offset="0%" style="stop-color:#818cf8"/>
+      <stop offset="100%" style="stop-color:#818cf8;stop-opacity:0"/>
+    </radialGradient>
+
+    <radialGradient id="mesh3" cx="60%" cy="70%" r="50%">
+      <stop offset="0%" style="stop-color:#06b6d4"/>
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:0"/>
+    </radialGradient>
+
+    <radialGradient id="mesh4" cx="15%" cy="85%" r="40%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#6366f1;stop-opacity:0"/>
+    </radialGradient>
+
+    <radialGradient id="mesh5" cx="90%" cy="80%" r="35%">
+      <stop offset="0%" style="stop-color:#2563eb"/>
+      <stop offset="100%" style="stop-color:#2563eb;stop-opacity:0"/>
+    </radialGradient>
+
+    <filter id="meshBlur">
+      <feGaussianBlur stdDeviation="100"/>
+    </filter>
+  </defs>
+
+  <!-- Base -->
+  <rect width="100%" height="100%" fill="#0f172a"/>
+
+  <!-- Mesh gradient blobs -->
+  <g filter="url(#meshBlur)">
+    <ellipse cx="384" cy="324" rx="600" ry="500" fill="url(#mesh1)"/>
+    <ellipse cx="1536" cy="216" rx="550" ry="450" fill="url(#mesh2)"/>
+    <ellipse cx="1152" cy="756" rx="650" ry="500" fill="url(#mesh3)"/>
+    <ellipse cx="288" cy="918" rx="500" ry="400" fill="url(#mesh4)"/>
+    <ellipse cx="1728" cy="864" rx="450" ry="380" fill="url(#mesh5)"/>
+  </g>
+
+  <!-- Subtle noise texture -->
+  <filter id="meshNoise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4"/>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+  <rect width="100%" height="100%" style="opacity:0.015" filter="url(#meshNoise)"/>
+</svg>

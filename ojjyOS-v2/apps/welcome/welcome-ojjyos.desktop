@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Welcome to ojjyOS
+Comment=Get started with ojjyOS v2
+Exec=/usr/share/ojjyos/welcome/welcome-ojjyos.py
+Icon=help-contents
+Categories=System;
+Keywords=welcome;help;tutorial;
+StartupNotify=true
