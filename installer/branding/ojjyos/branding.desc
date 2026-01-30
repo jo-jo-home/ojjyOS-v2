@@ -1,0 +1,32 @@
+---
+componentName: ojjyos
+
+# Display strings
+strings:
+    productName:         "ojjyOS v2"
+    shortProductName:    "ojjyOS"
+    version:             "2.0.0"
+    shortVersion:        "2.0"
+    versionedName:       "ojjyOS v2.0.0"
+    shortVersionedName:  "ojjyOS 2.0"
+    bootloaderEntryName: "ojjyOS"
+    productUrl:          "https://ojjyos.example.com"
+    supportUrl:          "https://ojjyos.example.com/support"
+    knownIssuesUrl:      "https://ojjyos.example.com/issues"
+    releaseNotesUrl:     "https://ojjyos.example.com/releases"
+
+# Images (relative to this directory)
+images:
+    productLogo:         "logo.png"
+    productIcon:         "icon.png"
+    productWelcome:      "welcome.png"
+
+# Slideshow during installation
+slideshow:               "show.qml"
+
+# Style settings
+style:
+    sidebarBackground:   "#0f172a"
+    sidebarText:         "#f1f5f9"
+    sidebarTextSelect:   "#3b82f6"
+    sidebarTextHighlight: "#60a5fa"

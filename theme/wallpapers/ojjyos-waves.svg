@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ojjyOS v2 Waves Wallpaper
+  Flowing blue waves
+  Made by Jonas Lee
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0c1929"/>
+      <stop offset="100%" style="stop-color:#1e3a5f"/>
+    </linearGradient>
+
+    <linearGradient id="wave1Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af"/>
+      <stop offset="100%" style="stop-color:#1e3a8a"/>
+    </linearGradient>
+
+    <linearGradient id="wave2Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb"/>
+      <stop offset="100%" style="stop-color:#1d4ed8"/>
+    </linearGradient>
+
+    <linearGradient id="wave3Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="100%" style="stop-color:#2563eb"/>
+    </linearGradient>
+
+    <linearGradient id="wave4Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#60a5fa"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky background -->
+  <rect width="100%" height="100%" fill="url(#skyGrad)"/>
+
+  <!-- Stars -->
+  <g fill="white" opacity="0.3">
+    <circle cx="100" cy="80" r="1"/>
+    <circle cx="300" cy="120" r="1.5"/>
+    <circle cx="500" cy="60" r="1"/>
+    <circle cx="750" cy="150" r="1.2"/>
+    <circle cx="1000" cy="90" r="1"/>
+    <circle cx="1200" cy="180" r="1.5"/>
+    <circle cx="1400" cy="70" r="1"/>
+    <circle cx="1600" cy="130" r="1.2"/>
+    <circle cx="1800" cy="100" r="1"/>
+    <circle cx="200" cy="200" r="0.8"/>
+    <circle cx="600" cy="220" r="1"/>
+    <circle cx="900" cy="250" r="0.8"/>
+    <circle cx="1100" cy="280" r="1"/>
+    <circle cx="1500" cy="240" r="0.8"/>
+    <circle cx="1700" cy="300" r="1"/>
+  </g>
+
+  <!-- Wave layers (back to front) -->
+  <path d="M0 500
+           C320 450, 640 550, 960 500
+           S1600 450, 1920 500
+           V1080 H0 Z"
+        fill="url(#wave1Grad)" opacity="0.6"/>
+
+  <path d="M0 580
+           C320 530, 640 630, 960 580
+           S1600 530, 1920 580
+           V1080 H0 Z"
+        fill="url(#wave2Grad)" opacity="0.7"/>
+
+  <path d="M0 680
+           C320 630, 640 730, 960 680
+           S1600 630, 1920 680
+           V1080 H0 Z"
+        fill="url(#wave3Grad)" opacity="0.8"/>
+
+  <path d="M0 780
+           C320 730, 640 830, 960 780
+           S1600 730, 1920 780
+           V1080 H0 Z"
+        fill="url(#wave4Grad)" opacity="0.9"/>
+
+  <!-- Foam highlights -->
+  <path d="M0 775
+           C320 725, 640 825, 960 775
+           S1600 725, 1920 775"
+        fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="3"/>
+</svg>

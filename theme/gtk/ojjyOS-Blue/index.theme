@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=ojjyOS-Blue
+Comment=Blue glassmorphism theme for ojjyOS v2
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=ojjyOS-Blue
+MetacityTheme=ojjyOS-Blue
+IconTheme=ojjyOS-Icons
+CursorTheme=ojjyOS-Cursors
+ButtonLayout=close,minimize,maximize:menu

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Performance Settings
+Comment=Adjust visual effects and performance
+Exec=/usr/share/ojjyos/settings/ojjyos-settings.py
+Icon=preferences-system-performance
+Categories=Settings;System;
+Keywords=performance;blur;animations;settings;
+StartupNotify=true

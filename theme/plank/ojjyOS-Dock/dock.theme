@@ -1,0 +1,43 @@
+#
+# ojjyOS v2 Plank Dock Theme
+# Blue glassmorphism style
+# Made by Jonas Lee
+#
+
+[PlankDockTheme]
+# Background
+TopRoundness=12
+BottomRoundness=0
+LineWidth=1
+OuterStrokeColor=147;;197;;253;;77
+FillStartColor=30;;58;;138;;180
+FillEndColor=15;;23;;42;;200
+InnerStrokeColor=255;;255;;255;;26
+
+# Indicators
+IndicatorSize=6
+GlowSize=36
+GlowTime=10000
+GlowPulseTime=2000
+
+# Badge
+BadgeColor=59;;130;;246;;255
+
+# Padding
+TopPadding=4
+BottomPadding=4
+HorizPadding=8
+ItemPadding=4
+
+# Urgent animation
+UrgentBounceHeight=1.3333333
+LaunchBounceHeight=0.5
+FadeOpacity=1.0
+ClickTime=300
+UrgentBounceTime=600
+LaunchBounceTime=600
+ActiveTime=200
+SlideTime=300
+FadeTime=250
+HideTime=250
+GlowSize=36
